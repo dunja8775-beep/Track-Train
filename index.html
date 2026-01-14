@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track&Train</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="landing">
+
+    <!-- HERO -->
+    <section class="hero">
+        <h1>Track&Train</h1>
+        <p class="hero-opis">
+            Pametno planiraj trening. Prati napredak. Ostani dosledan.
+        </p>
+    </section>
+
+    <!-- FORMA -->
+    <section class="sekcija-forma">
+        <form id="profilForma" class="forma-korisnika">
+
+            <input type="text" placeholder="Ime">
+            <input type="number" id="visina" placeholder="Visina (cm)">
+            <input type="number" id="tezina" placeholder="Težina (kg)">
+            <input type="number" placeholder="Godine">
+
+            <select>
+                <option value="">Pol</option>
+                <option>Muški</option>
+                <option>Ženski</option>
+            </select>
+
+            <select>
+                <option value="">Broj trening dana nedeljno</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+            <button type="button" onclick="izracunajBMI()">Izračunaj BMI</button>
+        </form>
+    </section>
+
+    <!-- MOTIVACIJA -->
+    <section class="motivacija">
+        <p>Doslednost je jača od motivacije.</p>
+    </section>
+
+    <!-- SLIKA -->
+    <section class="slika-sekcija">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Korisnik">
+    </section>
+
+
+    <!-- BMI SEKCIJA -->
+    <section class="bmi-sekcija">
+        <h2>Body Mass Index (BMI)</h2>
+
+        <!-- BMI SKALA -->
+        <div class="bmi-skala-wrapper">
+            <div class="bmi-skala">
+                <div class="bmi-segment pothranjen">Pothranjen</div>
+                <div class="bmi-segment normalan">Normalan</div>
+                <div class="bmi-segment prekomeran">Prekomerna težina</div>
+                <div class="bmi-segment gojaznost">Gojaznost</div>
+            </div>
+
+            
+            <!-- LINIJASTI INDIKATOR -->
+    <div class="bmi-linija" id="bmiLinija"></div>
+</div>
+
+<div class="bmi-rezultat" id="bmiRezultat"></div>
+<div class="bmi-motivacija" id="bmiMotivacija"></div>
+
+
+        <!-- BMI OPIS -->
+        <div class="bmi-opis">
+            <h3>Šta je BMI?</h3>
+            <p>
+                BMI (Body Mass Index) je indeks telesne mase koji se koristi kao
+                okvirni pokazatelj da li je telesna težina osobe u zdravom rasponu
+                u odnosu na visinu.
+            </p>
+
+            <p>
+                Računa se kao odnos telesne mase (kg) i kvadrata telesne visine (m²).
+                Iako BMI ne meri procenat masti direktno, često se koristi u
+                fitness i zdravstvenim aplikacijama kao početna referenca.
+            </p>
+
+            <p class="bmi-napomena">
+                Napomena: BMI ne uzima u obzir mišićnu masu, pa sportisti mogu imati
+                viši BMI bez zdravstvenog rizika.
+            </p>
+        </div>
+    </section>
+    <!-- RECENZIJE -->
+    <section class="recenzije">
+        <h2>Šta korisnici kažu</h2>
+
+        <div class="recenzije-grid">
+            <div class="recenzija">
+                <p>
+                    “Track&Train mi je pomogao da konačno imam jasan plan
+                    i ostanem dosledan treningu.”
+                </p>
+                <span>— Marko, 24</span>
+            </div>
+
+            <div class="recenzija">
+                <p>
+                    “Jednostavno, pregledno i motivišuće.
+                    Tačno ono što mi je falilo.”
+                </p>
+                <span>— Ana, 27</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>Track&Train © 2026</p>
+        <p>Kontakt: support@tracktrain.app</p>
+        <p>Adresa: Beograd, Srbija</p>
+        <p><a href="#">Help</a> | <a href="#">FAQ</a></p>
+    </footer>
+<script src="bmi.js"></script>
+</body>
+</html>
