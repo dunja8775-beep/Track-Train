@@ -11,7 +11,7 @@ function izracunajBMI() {
         motivacija.textContent = "";
         return;
     }
-
+    //asdadsa
     const visinaM = visina / 100;
     const bmi = (tezina / (visinaM * visinaM)).toFixed(1);
 
