@@ -21,13 +21,13 @@
     <section class="sekcija-forma">
         <form id="profilForma" class="forma-korisnika">
 
-            <input type="text" id = "ime" placeholder="Ime">
-            <input type="text" id = "pass" placeholder="Password">
-            <input type="number" id="visina" placeholder="Visina (cm)">
-            <input type="number" id="tezina" placeholder="Težina (kg)">
-            <input type="number" id="tezina" placeholder="Godine">
+            <input type="text" id = "ime" name = "ime" placeholder="Ime">
+            <input type="password" id = "pass" name = "pass" placeholder="Password">
+            <input type="number" id="visina" name="visina" placeholder="Visina (cm)">
+            <input type="number" id="tezina" name="tezina" placeholder="Težina (kg)">
+            <input type="number" id="tezina" name="godine" placeholder="Godine">
 
-            <select>
+            <select name = "pol">
                 <option value="">Pol</option>
                 <option>Muški</option>
                 <option>Ženski</option>
@@ -40,8 +40,11 @@
                 <option>4</option>
                 <option>5</option>
             </select>-->
-            <button type="button" onclick="napraviAcc()">Izračunaj BMI</button>
+            <!--<button type="button">Izračunaj BMI</button>-->
+            <input type="submit" class = "button" value="SIGN IN">
+            <a class = "button" href="./druga_str.html">LOG IN</a>
         </form>
+        
     </section>
 
     <!-- MOTIVACIJA -->

@@ -109,7 +109,7 @@ body.landing {
     box-shadow: 0 0 0 3px rgba(56,189,248,0.2);
 }
 
-.forma-korisnika button {
+.forma-korisnika .button {
     margin-top: 10px;
     background-color: var(--primay-color);
     color: #000;
@@ -121,7 +121,7 @@ body.landing {
     transition: all 0.3s ease;
 }
 
-.forma-korisnika button:hover {
+.forma-korisnika .button:hover {
     background-color: var(--primay-dark);
     transform: translateY(-2px);
     box-shadow: 0 5px 15px rgba(56,189,248,0.3);

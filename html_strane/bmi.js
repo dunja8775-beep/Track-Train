@@ -1,4 +1,5 @@
-
+let form = document.querySelector('form');
+form.addEventListener("submit", napraviAcc);
 
 function izracunajBMI() {
     const visina = document.getElementById("visina").value;
@@ -47,13 +48,13 @@ function izracunajBMI() {
     motivacija.textContent = motiv;
 }
 
-function napraviAcc(){
-    let form = document.querySelector('form');
+function napraviAcc(event){
+    event.preventDefault();
+
     let form_data = new FormData(form);
     let data = Object.fromEntries(form_data);
     let jsonData = JSON.stringify(data);
 
-    event.preventDefault();
     fetch('http://localhost:4130/api/korisnici',{
         method : 'POST',
         headers : {
@@ -61,7 +62,8 @@ function napraviAcc(){
         },
         body: jsonData,
     }).then(res => res.json())
-    .then(result => console.log(result));
+    .then(result => console.log(result))
+    .catch(err => console.log(err));
 
     izracunajBMI();
 }
