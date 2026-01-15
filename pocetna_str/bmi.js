@@ -1,3 +1,5 @@
+
+
 function izracunajBMI() {
     const visina = document.getElementById("visina").value;
     const tezina = document.getElementById("tezina").value;
@@ -45,3 +47,21 @@ function izracunajBMI() {
     motivacija.textContent = motiv;
 }
 
+function napraviAcc(){
+    let form = document.querySelector('form');
+    let form_data = new FormData(form);
+    let data = Object.fromEntries(form_data);
+    let jsonData = JSON.stringify(data);
+
+    event.preventDefault();
+    fetch('http://localhost:4130/api/korisnici',{
+        method : 'POST',
+        headers : {
+            'Content-Type' : 'application/json'
+        },
+        body: jsonData,
+    }).then(res => res.json())
+    .then(result => console.log(result));
+
+    izracunajBMI();
+}
