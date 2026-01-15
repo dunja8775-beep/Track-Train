@@ -1,25 +1,17 @@
 const express = require('express');
 const http = require('http');
-const fs = reqire('fs');
+const fs = require('fs');
+const path = require('path');
 
+const pathToFrontPage = path.join(__dirname, "./pocetna_str");
 
 const app = express();
+
 app.use(express.json()); //pravi aplikaciju 
 
-server = http.createServer((req,res)=>{
-    let filename = "../index.html";// nadje fajl
+app.use(express.static(pathToFrontPage));
 
-    fs.readFile(filename,'utdf8',(err,results)=>{//cita fajl
-        if(err) console.log("read: "+err);
-        return;
-    });
-});
-
-
-app.listen(4130/*ovo je port servera*/,() => {
-    console.log("app started sucessfully")
-})
-server.listen(4130,() => {
+app.listen(4130,() => {
     console.log("server started sucessfully")
 })
 //http://localhost:4130/ da bi usli na sajt koji smo napravili
