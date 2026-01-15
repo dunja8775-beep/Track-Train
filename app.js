@@ -7,9 +7,12 @@ const app = express();
 app.use(express.json()); //pravi aplikaciju 
 
 server = http.createServer((req,res)=>{
-    let filename = "../index.html";
+    let filename = "../index.html";// nadje fajl
 
-    fs.readFile()
+    fs.readFile(filename,'utdf8',(err,results)=>{//cita fajl
+        if(err) console.log("read: "+err);
+        return;
+    });
 });
 
 
@@ -19,9 +22,4 @@ app.listen(4130/*ovo je port servera*/,() => {
 server.listen(4130,() => {
     console.log("server started sucessfully")
 })
-
-app.get('/', (req,res) =>{
-    req.body;
-    res.send('../index.html');
-});
 //http://localhost:4130/ da bi usli na sajt koji smo napravili
