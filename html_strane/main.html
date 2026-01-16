@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track&Train</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src = 
+    "https://cdnjs.cloudflare.com/ajax/libs/underscore.js/1.9.1/underscore-min.js">
+    </script>
+</head>
+
+<body class="landing">
+
+    <section class="hero">
+        <h1>Track&Train</h1>
+        <h1 id="ime_korisnika"></h1>
+    </section>
+
+    <!-- BMI SEKCIJA -->
+    <section class="bmi-sekcija">
+        <h2>Body Mass Index (BMI)</h2>
+
+        <!-- BMI SKALA -->
+        <div class="bmi-skala-wrapper">
+            <div class="bmi-skala">
+                <div class="bmi-segment pothranjen">Pothranjen</div>
+                <div class="bmi-segment normalan">Normalan</div>
+                <div class="bmi-segment prekomeran">Prekomerna težina</div>
+                <div class="bmi-segment gojaznost">Gojaznost</div>
+            </div>
+
+            
+            <!-- LINIJASTI INDIKATOR -->
+        <div class="bmi-linija" id="bmiLinija"></div>
+        </div>
+
+<div class="bmi-rezultat" id="bmiRezultat"></div>
+<div class="bmi-motivacija" id="bmiMotivacija"></div>
+
+
+        <!-- BMI OPIS -->
+        <div class="bmi-opis">
+            <h3>Šta je BMI?</h3>
+            <p>
+                BMI (Body Mass Index) je indeks telesne mase koji se koristi kao
+                okvirni pokazatelj da li je telesna težina osobe u zdravom rasponu
+                u odnosu na visinu.
+            </p>
+
+            <p>
+                Računa se kao odnos telesne mase (kg) i kvadrata telesne visine (m²).
+                Iako BMI ne meri procenat masti direktno, često se koristi u
+                fitness i zdravstvenim aplikacijama kao početna referenca.
+            </p>
+
+            <p class="bmi-napomena">
+                Napomena: BMI ne uzima u obzir mišićnu masu, pa sportisti mogu imati
+                viši BMI bez zdravstvenog rizika.
+            </p>
+        </div>
+    </section>
+
+    <!--DNEVNI UNOS VODE-->
+    <section class="bmi-sekcija">
+        <h2>Dnevni unos vode</h2>
+
+        <!-- DUV OPIS -->
+        <div class="bmi-opis">
+            <h3>Kolkiki je vas dnevni unos vode</h3>
+            <h3><div class="bmi-rezultat" id="duvRezultat">???</div></h3>
+        </div>
+        <div class="bmi-motivacija" id="duvMotivacija"></div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>Track&Train © 2026</p>
+        <p>Kontakt: support@tracktrain.app</p>
+        <p>Adresa: Beograd, Srbija</p>
+        <p><a href="#">Help</a> | <a href="#">FAQ</a></p>
+    </footer>
+<script type="text/javascript" src="bmi.js"></script>
+</body>
+</html>
