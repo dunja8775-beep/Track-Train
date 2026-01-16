@@ -28,6 +28,7 @@ const admin = {
     visina: "420",
     godine: "what are you a cop?",
 }
+
 fetch('http://localhost:4130/api/korisnici',{
         method : 'POST',
         headers : {

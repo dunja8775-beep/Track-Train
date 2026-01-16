@@ -28,6 +28,8 @@ const getKorisnikById = (req,res)=>{
   res.json(korisnici[id]);
 }
 
+
+
 module.exports = {
   getAllKorisnici,
   createKorisnik,

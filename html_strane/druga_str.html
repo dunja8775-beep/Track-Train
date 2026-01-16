@@ -9,7 +9,7 @@
     ovo je samo test
 
     <script>
-        fetch('http://localhost:4130/api/korisnici',{method : 'GET'}).then(res => res.json())
+        return fetch('http://localhost:4130/api/korisnici',{method : 'GET'}).then(res => res.json())
         .then(result => console.log(result))
         .catch(err => console.log(err));
     </script>

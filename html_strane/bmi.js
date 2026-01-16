@@ -1,5 +1,5 @@
 let form = document.querySelector('form');
-form.addEventListener("submit", napraviAcc);
+form.addEventListener("submit", AccSetUp);
 
 function izracunajBMI() {
     const visina = document.getElementById("visina").value;
@@ -48,22 +48,45 @@ function izracunajBMI() {
     motivacija.textContent = motiv;
 }
 
-function napraviAcc(event){
-    event.preventDefault();
-
+function AccSetUp(event){
+    
+    console.log("peavim acc");
     let form_data = new FormData(form);
     let data = Object.fromEntries(form_data);
-    let jsonData = JSON.stringify(data);
+    korisnikCheck(data, korisnikMakeAcc)
+    event.preventDefault();
+}
 
-    fetch('http://localhost:4130/api/korisnici',{
+function korisnikCheck(data, Callback) {
+        const korisnici = fetch('http://localhost:4130/api/korisnici').then(res=>res.clone().json())
+        korisnici.then(function(result) {
+            for(x in result)
+            {
+                console.log(result[x]);
+                if(JSON.stringify(result[x]) === JSON.stringify(data)) {
+                    console.log("nadjen");
+                    alert("KORISNIK VEC POSTOJI");
+                    console.log("KORISNIK VEC POSTOJI");
+                    return 0;
+                }
+            }
+            console.log("nenadjen");
+            Callback(data);
+        });
+}
+
+function korisnikMakeAcc(data)
+{
+     let jsonData = JSON.stringify(data);
+    console.log("napravljen acc");
+        fetch('http://localhost:4130/api/korisnici',{
         method : 'POST',
         headers : {
             'Content-Type' : 'application/json'
         },
         body: jsonData,
-    }).then(res => res.json())
-    .then(result => console.log(result))
-    .catch(err => console.log(err));
+        }).then(res => res.json())
+        .catch(err => console.log(err));
 
-    izracunajBMI();
+        izracunajBMI();
 }
