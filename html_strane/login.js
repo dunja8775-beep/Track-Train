@@ -15,8 +15,9 @@ function korisnikCheck(data) {
         korisnici.then(function(result) {
             for(x in result)
             {
+                console.log(JSON.stringify(data));
                 console.log(result[x]);
-                if(JSON.stringify(result[x]['ime']) == JSON.stringify(data['ime']) && JSON.stringify(result[x]['ime']) == JSON.stringify(data['ime'])) {
+                if(JSON.stringify(result[x]['ime']) == JSON.stringify(data['ime']) && JSON.stringify(result[x]['pass']) == JSON.stringify(data['pass'])) {
                     console.log("nadjen");
                     data = result[x];
                     console.log(JSON.stringify(data));
