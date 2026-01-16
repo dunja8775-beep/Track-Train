@@ -3,12 +3,12 @@
     /* ================= BOJE ================= */
 
     /* Primarne (plava tema) */
-    --primay-color: #38bdf8;        /* svetlo plava */
-    --primay-dark: #0ea5e9;         /* tamno plava */
-    --primay-light: #7dd3fc;
+    --primay-color: #93ee90;        /* svetlo plava */
+    --primay-dark: #2e6f40;         /* tamno plava */
+    --primay-light: #3b8d52;
 
     /* Akcent */
-    --accent-turquoise: #2dd4bf;
+    --accent-turquoise: #2e6f40;
 
     /* Statusi */
     --danger-color: #ef4444;
@@ -16,15 +16,15 @@
 
     /* ================= POZADINE ================= */
 
-    --bg-dark: #1f2933;             /* glavna pozadina */
+    --bg-dark: #abeca9;             /* glavna pozadina */
     --card-bg: #273340;             /* kartice */
     --card-hover: #334155;
     --input-bg: #334155;
 
     /* ================= TEKST ================= */
 
-    --text-light: #f1f5f9;          /* sivkasto bela */
-    --text-gray: #94a3b8;
+    --text-light: #2e6f40;          /* sivkasto bela */
+    --text-gray: #2e6f40;
 
     /* ================= UI ================= */
 
@@ -159,7 +159,7 @@ body.landing {
 
 .recenzije h2 {
     margin-bottom: 30px;
-    color: var(--primay-color);
+    color: var(--accent-turquoise);
 }
 
 .recenzije-grid {
@@ -231,7 +231,7 @@ body.landing {
 }
 
 .bmi-sekcija h2 {
-    color: var(--primay-color);
+    color: var(--accent-turquoise);
     margin-bottom: 25px;
 }
 
@@ -279,7 +279,7 @@ body.landing {
 
 .bmi-opis h3 {
     margin-bottom: 15px;
-    color: var(--accent-turquoise);
+    color: var(--primay-color);
 }
 
 .bmi-opis p {

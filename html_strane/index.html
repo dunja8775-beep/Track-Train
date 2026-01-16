@@ -24,44 +24,37 @@
     <section class="sekcija-forma">
         <form id="profilForma" class="forma-korisnika">
 
-            <input type="text" id = "ime" name = "ime" placeholder="Ime">
-            <input type="password" id = "pass" name = "pass" placeholder="Password">
-            <input type="number" id="visina" name="visina" min="54.6" max="272" placeholder="Visina (cm)">
-            <input type="number" id="tezina" name="tezina" min="2.1" max = "635" placeholder="Težina (kg)">
-            <input type="number" id="tezina" name="godine" placeholder="Godine">
+            <input type="text" id = "ime" name = "ime" placeholder="Ime" required>
+            <input type="password" id = "pass" name = "pass" placeholder="Password" required> 
+            <input type="number" id="visina" name="visina" min="54" max="272" placeholder="Visina (cm)" required>
+            <input type="number" id="tezina" name="tezina" min="2" max = "635" placeholder="Težina (kg)" required>
+            <input type="number" id="godine" name="godine" placeholder="Godine" required>
 
-            <select name = "pol">
-                <option value="">Pol</option>
+            <select id="pol" name = "pol">
+                <option value="Null">Pol</option>
                 <option>Muški</option>
                 <option>Ženski</option>
             </select>
 
-            <!--<select>
-                <option value="">Broj trening dana nedeljno</option>
+            <select id="br_tr" name = "br_treninga" required>
+                <option value="0">Broj trening dana nedeljno</option>
                 <option>2</option>
                 <option>3</option>
                 <option>4</option>
                 <option>5</option>
-            </select>-->
-            <!--<button type="button">Izračunaj BMI</button>-->
+            </select>
             <input type="submit" class = "button" value="SIGN IN">
             <a class = "button" href="./druga_str.html">LOG IN</a>
         </form>
-        
+        <!--<button class="button" onclick="korisnikDelete(0)">delete<button></button>-->
     </section>
 
     <!-- MOTIVACIJA -->
     <section class="motivacija">
-        <p>Doslednost je jača od motivacije.</p>
+        <p></p>
     </section>
 
-    <!-- SLIKA -->
-    <section class="slika-sekcija">
-        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Korisnik">
-    </section>
-
-    <!-- asdas-->
-    <!-- BMI SsssEKCIJA -->
+    <!-- BMI SEKCIJA -->
     <section class="bmi-sekcija">
         <h2>Body Mass Index (BMI)</h2>
 
@@ -76,8 +69,8 @@
 
             
             <!-- LINIJASTI INDIKATOR -->
-    <div class="bmi-linija" id="bmiLinija"></div>
-</div>
+        <div class="bmi-linija" id="bmiLinija"></div>
+        </div>
 
 <div class="bmi-rezultat" id="bmiRezultat"></div>
 <div class="bmi-motivacija" id="bmiMotivacija"></div>
@@ -104,6 +97,21 @@
             </p>
         </div>
     </section>
+
+    <!--DNEVNI UNOS VODE-->
+    <section class="bmi-sekcija">
+        <h2>Dnevni unos vode</h2>
+
+        <!-- DUV OPIS -->
+        <div class="bmi-opis">
+            <h3>Kolkiki je vas dnevni unos vode</h3>
+            <p><div class="bmi-rezultat" id="duvRezultat">???</div></p>
+        </div>
+        <div class="bmi-motivacija" id="duvMotivacija"></div>
+
+    </section>
+    
+
     <!-- RECENZIJE -->
     <section class="recenzije">
         <h2>Šta korisnici kažu</h2>
