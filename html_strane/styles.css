@@ -1,0 +1,333 @@
+/* ================= LANDING PAGE ================= */
+:root {
+    /* ================= BOJE ================= */
+
+    /* Primarne (plava tema) */
+    --primay-color: #93ee90;        /* svetlo plava */
+    --primay-dark: #2e6f40;         /* tamno plava */
+    --primay-light: #3b8d52;
+
+    /* Akcent */
+    --accent-turquoise: #2e6f40;
+
+    /* Statusi */
+    --danger-color: #ef4444;
+    --success-color: #22c55e;
+
+    /* ================= POZADINE ================= */
+
+    --bg-dark: #abeca9;             /* glavna pozadina */
+    --card-bg: #273340;             /* kartice */
+    --card-hover: #334155;
+    --input-bg: #334155;
+
+    /* ================= TEKST ================= */
+
+    --text-light: #2e6f40;          /* sivkasto bela */
+    --text-gray: #2e6f40;
+
+    /* ================= UI ================= */
+
+    --border-radius: 10px;
+    --border-radiuscards: 12px;
+
+    --shadow-sm: 0 4px 6px rgba(0,0,0,0.15);
+    --shadow-md: 0 10px 15px rgba(0,0,0,0.2);
+    --shadow-lg: 0 20px 25px rgba(0,0,0,0.25);
+}
+
+body.landing {
+    background-color: var(--bg-dark);
+    color: var(--text-light);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: sans-serif;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 40px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    background: linear-gradient(
+        to right,
+        var(--primay-color),
+        var(--accent-turquoise)
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero-opis {
+    margin-top: 15px;
+    font-size: 1.2rem;
+    color: var(--text-gray);
+}
+
+/* FORMA */
+.sekcija-forma {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.forma-korisnika {
+    background-color: var(--card-bg);
+    padding: 35px;
+    border-radius: var(--border-radiuscards);
+    box-shadow: var(--shadow-lg);
+    width: 100%;
+    max-width: 420px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    animation: fadeIn 0.5s ease;
+}
+
+.forma-korisnika input,
+.forma-korisnika select {
+    background-color: var(--input-bg);
+    border: 2px solid transparent;
+    border-radius: var(--border-radius);
+    padding: 14px;
+    color: var(--text-light);
+    font-size: 1rem;
+}
+
+.forma-korisnika input:focus,
+.forma-korisnika select:focus {
+    border-color: var(--primay-color);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(56,189,248,0.2);
+}
+
+.forma-korisnika .button {
+    margin-top: 10px;
+    background-color: var(--primay-color);
+    color: #000;
+    font-weight: 600;
+    border: none;
+    padding: 16px;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.forma-korisnika .button:hover {
+    background-color: var(--primay-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(56,189,248,0.3);
+}
+
+/* MOTIVACIJA */
+.motivacija {
+    margin: 30px 0 50px;
+    font-size: 1.1rem;
+    color: var(--accent-turquoise);
+    font-style: italic;
+}
+
+/* SLIKA */
+.slika-sekcija {
+    margin-bottom: 60px;
+}
+
+.slika-sekcija img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: var(--shadow-md);
+    border: 3px solid var(--primay-color);
+}
+
+/* RECENZIJE */
+.recenzije {
+    width: 100%;
+    max-width: 900px;
+    margin-bottom: 80px;
+    text-align: center;
+}
+
+.recenzije h2 {
+    margin-bottom: 30px;
+    color: var(--accent-turquoise);
+}
+
+.recenzije-grid {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.recenzija {
+    background-color: var(--card-bg);
+    padding: 25px;
+    border-radius: var(--border-radiuscards);
+    max-width: 350px;
+    box-shadow: var(--shadow-md);
+    font-size: 0.95rem;
+}
+
+.recenzija span {
+    display: block;
+    margin-top: 15px;
+    color: var(--text-gray);
+    font-size: 0.9rem;
+}
+
+/* FOOTER */
+.footer {
+    width: 100%;
+    background-color: #1b2430;
+    padding: 30px 15px;
+    text-align: center;
+    margin-top: auto;
+}
+
+.footer p,
+.footer a {
+    color: var(--text-gray);
+    font-size: 0.9rem;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: var(--primay-color);
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .forma-korisnika {
+        padding: 25px;
+    }
+
+    .recenzije-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* ================= BMI SEKCIJA ================= */
+
+.bmi-sekcija {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.bmi-sekcija h2 {
+    color: var(--accent-turquoise);
+    margin-bottom: 25px;
+}
+
+/* BMI SKALA */
+.bmi-skala {
+    display: flex;
+    border-radius: var(--border-radiuscards);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    margin-bottom: 35px;
+}
+
+.bmi-segment {
+    flex: 1;
+    padding: 20px 10px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #000;
+}
+
+.pothranjen {
+    background-color: #60a5fa;
+}
+
+.normalan {
+    background-color: #22c55e;
+}
+
+.prekomeran {
+    background-color: #facc15;
+}
+
+.gojaznost {
+    background-color: #ef4444;
+}
+
+/* BMI OPIS */
+.bmi-opis {
+    background-color: var(--card-bg);
+    padding: 30px;
+    border-radius: var(--border-radiuscards);
+    box-shadow: var(--shadow-md);
+    text-align: left;
+}
+
+.bmi-opis h3 {
+    margin-bottom: 15px;
+    color: var(--primay-color);
+}
+
+.bmi-opis p {
+    margin-bottom: 12px;
+    color: var(--text-gray);
+    line-height: 1.6;
+}
+
+.bmi-napomena {
+    font-size: 0.85rem;
+    font-style: italic;
+    color: var(--text-light);
+}
+/* BMI LINIJASTI INDIKATOR */
+.bmi-skala-wrapper {
+    position: relative;
+}
+
+.bmi-linija {
+    position: absolute;
+    top: -6px;
+    width: 3px;
+    height: 65px;
+    background: linear-gradient(
+        to bottom,
+        var(--accent-turquoise),
+        var(--primay-color)
+    );
+    border-radius: 2px;
+    transform: translateX(-50%);
+    display: none;
+    transition: left 0.6s ease;
+}
+
+/* REZULTAT */
+.bmi-rezultat {
+    margin-top: 18px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-align: center;
+    color: var(--text-light);
+}
+
+/* MOTIVACIJA */
+.bmi-motivacija {
+    margin-top: 10px;
+    font-size: 0.95rem;
+    text-align: center;
+    color: var(--text-gray);
+    font-style: italic;
+}
